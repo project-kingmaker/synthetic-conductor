@@ -6,7 +6,7 @@ Built around two MCP engines:
 - **[LivePilot](https://github.com/dreamrec/LivePilot)** — Ableton Live 12 DAW automation: browser preset loading, MIDI clip creation/editing, tempo & transport control, and real-time master audio capture (`LivePilot_Analyzer`).
 - **[Time Circle](https://github.com/delta-orchid/time-circle)** — Deterministic harmonic progression engine, key transposition, groove/swing settings, and turnaround generation via `time-circle-mcp`.
 
-> **Provenance**: Distilled from a production run that generated 120 Lo-Fi Jazz tracks across all 12 keys, 5 sub-styles, and 36-bar (3-chorus) arrangements.
+> **Provenance & Dataset**: Distilled from a production run that generated 120 Lo-Fi Jazz tracks across all 12 major & minor keys, 5 sub-styles, and 36-bar (3-chorus) arrangements — published on Hugging Face as **[`itslenoid/jazz-lowfi`](https://huggingface.co/datasets/itslenoid/jazz-lowfi)**.
 
 ---
 
