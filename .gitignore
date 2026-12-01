@@ -1,0 +1,20 @@
+# Local MCP configurations (contain machine-specific paths)
+.mcp.json
+.agents/mcp_config.json
+
+# Generated audio & MIDI
+output/
+*.mp3
+*.wav
+*.mid
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Logs & OS
+*.log
+.DS_Store

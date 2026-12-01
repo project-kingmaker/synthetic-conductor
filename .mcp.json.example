@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "LivePilot": {
+      "command": "/path/to/LivePilot/.venv/bin/python",
+      "args": [
+        "-m",
+        "mcp_server"
+      ],
+      "env": {
+        "PYTHONPATH": "/path/to/LivePilot"
+      }
+    },
+    "timecircle": {
+      "command": "node",
+      "args": [
+        "/path/to/time-circle-mcp/dist/index.js"
+      ]
+    }
+  }
+}
