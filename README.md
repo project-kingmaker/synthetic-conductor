@@ -5,7 +5,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![MCP](https://img.shields.io/badge/MCP-Multi--Server-6E56CF)](https://modelcontextprotocol.io/)
 [![Ableton Live 12](https://img.shields.io/badge/Ableton-Live%2012-000000?logo=abletonlive&logoColor=white)](https://www.ableton.com/)
-[![Dataset](https://img.shields.io/badge/Hugging%20Face-itslenoid%2Fjazz--lowfi-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/itslenoid/jazz-lowfi)
+[![Dataset](https://img.shields.io/badge/Hugging%20Face-itslenoid%2Fjazz--lofi-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/itslenoid/jazz-lofi)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Synthetic Conductor bridges AI agents and Digital Audio Workstations over the **Model Context Protocol (MCP)**. It coordinates two independent MCP servers—**[Time Circle](https://github.com/delta-orchid/time-circle)** for deterministic music theory and **[LivePilot](https://github.com/dreamrec/LivePilot)** for Ableton Live 12 DAW automation—to compose, arrange, perform, and master full tracks end-to-end.
@@ -16,7 +16,7 @@ Synthetic Conductor bridges AI agents and Digital Audio Workstations over the **
 
 - **Multi-MCP Orchestration**: Coordinates a Node.js MCP server (`time-circle-mcp`) and a Python MCP server (`LivePilot`) over stdio in a single agentic or batch pipeline.
 - **Deterministic + Generative Hybrid**: Pairs deterministic harmonic state (progressions, key transposition, swing, turnarounds) with procedural MIDI voicing (`scripts/midi_gen.py`) and real-time DAW rendering.
-- **Production-Scale Automation**: Resumable, fault-tolerant batch runner (`scripts/generate_batch.py`) used to produce the 120-track **[`itslenoid/jazz-lowfi`](https://huggingface.co/datasets/itslenoid/jazz-lowfi)** dataset across all 12 major & minor keys, 5 sub-styles, and 36-bar arrangements.
+- **Production-Scale Automation**: Resumable, fault-tolerant batch runner (`scripts/generate_batch.py`) used to produce the 120-track **[`itslenoid/jazz-lofi`](https://huggingface.co/datasets/itslenoid/jazz-lofi)** dataset across all 12 major & minor keys, 5 sub-styles, and 36-bar arrangements.
 - **Agent-First Design**: Ships with [`AGENTS.md`](AGENTS.md) runbooks so AI coding agents can inspect Ableton sessions, load instrument presets, and audition tracks autonomously.
 
 ---
